@@ -10,9 +10,9 @@ Tested on a UV-K1. Needs a firmware with overlay apps (app API level 4).
 ## Screen
 
 ```
-L:ALL SQ-100      433.52500        RX  FM      <- status bar
+L:ALL SQ-100      433.52500        RX  FM       <- status bar
  3/12          M3 Repeater           -112dB     <- position, channel, level
-  ▂▃▅█▃▂ ...  bars, one per channel
+  ▂ ▃ ▅ █ ▃ ▂ ▂ ▃ ▅ █ ▃ ▂ ▂ ▃ ▅ █               <- bars, one per channel
   - - - - - - - - - - - - - - - -               <- dashed line = squelch
   ▔▔▔ ▔▔▔ ...                                   <- tick = one channel
 12:PG 3*:LST 5:MON 0:MOD 9#:SQ                  <- keys
